@@ -1,4 +1,6 @@
-# Tasks
+# Inbox
+- [ ] Heading Outliner 🔽 #project Outliner edits on headings
+- [ ] Fix visual corruption when changing heading levels https://github.com/TGRRRR/heading-outliner/issues/3
 - [ ] Implement moving all selected blocks up/down, same way as indenting/unindenting selected blocks work
 - [ ] Implement custom movement modifier configuration via individual ALT, CTRL, SHIFT boolean toggles in settings
 - [ ] Make view always follow the edited Section

@@ -36,7 +36,7 @@ Or just search **Heading Outliner** in Obsidian Settings â†’ Community plugins â
 | Move section down | `Ctrl+Shift+â†“`                |
 | Indent section    | `Tab` (on heading line)       |
 | Unindent section  | `Shift+Tab` (on heading line) |
-> Hotkeys are handled via CodeMirror 6 keymaps and are not exposed to Obsidian's hotkey manager. This is intentional: these keys need context-aware interception (activate only on heading lines, pass through otherwise) which Obsidian's command system cannot provide (see [Hotkey Architecture Dilemma](https://github.com/tgrrrr/heading-outliner/blob/main/Heading%20Outliner.md#hotkey-architecture-dilemma)). Custom modifier configuration is planned for a future release.
+> Hotkeys are handled via CodeMirror 6 keymaps and are not exposed to Obsidian's hotkey manager. This is intentional: these keys need context-aware interception (activate only on heading lines, pass through otherwise) which Obsidian's command system cannot provide (see [Hotkey Architecture Dilemma](Heading%20Outliner.md#hotkey-architecture-dilemma)). Custom modifier configuration is planned for a future release.
 # Settings
 | Setting | Default | Description |
 |---------|---------|-------------|
@@ -47,6 +47,9 @@ Or just search **Heading Outliner** in Obsidian Settings â†’ Community plugins â
 - [ ] Implement custom movement modifier configuration via individual ALT, CTRL, SHIFT boolean toggles in settings
 - [ ] Implement Drag-n-drop
 # Changelog
+## 1.1.1
+- Updated the author name and links to Autoptimism. No changes to plugin behavior.
+
 ## 1.1.0
 - **New:** `Fold more` and `Fold less` commands for progressive outline folding
 - **New:** Commands operate on all selected visible headings, falling back to cursor heading when nothing is selected

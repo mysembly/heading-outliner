@@ -40,7 +40,7 @@ jobs:
         with:
           body: |
             ## What's Changed
-            See [CHANGELOG.md](https://github.com/TGRRRR/heading-outliner/blob/main/CHANGELOG.md) for details.
+            See the [changelog](${{ github.server_url }}/${{ github.repository }}/blob/${{ github.ref_name }}/README.md#changelog) for details.
           files: |
             main.js
             manifest.json

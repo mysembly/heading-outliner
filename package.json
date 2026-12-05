@@ -1,6 +1,6 @@
 {
   "name": "heading-outliner",
-  "version": "1.0.2",
+  "version": "1.1.1",
   "description": "Outliner-style editing for heading-based Markdown: move, indent, and unindent full sections with keyboard shortcuts.",
   "main": "main.js",
   "scripts": {
@@ -9,8 +9,8 @@
     "deploy": "npm run build && node deploy.js"
   },
   "keywords": [],
-  "author": "TGRRRR",
-  "repository": "https://github.com/tgrrrr/heading-outliner",
+  "author": "Autoptimism",
+  "repository": "https://github.com/autoptimism/heading-outliner",
   "license": "MIT",
   "devDependencies": {
     "@types/node": "^16.11.29",

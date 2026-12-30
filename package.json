@@ -9,8 +9,8 @@
     "deploy": "npm run build && node deploy.js"
   },
   "keywords": [],
-  "author": "Autoptimism",
-  "repository": "https://github.com/autoptimism/heading-outliner",
+  "author": "Mysembly",
+  "repository": "https://github.com/mysembly/heading-outliner",
   "license": "MIT",
   "devDependencies": {
     "@types/node": "^16.11.29",

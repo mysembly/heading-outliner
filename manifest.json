@@ -4,8 +4,8 @@
   "version": "1.1.1",
   "minAppVersion": "1.0.0",
   "description": "Outliner-style editing for heading-based Markdown: move, indent, and unindent full sections with keyboard shortcuts.",
-  "author": "Autoptimism",
-  "authorUrl": "https://github.com/autoptimism",
+  "author": "Mysembly",
+  "authorUrl": "https://github.com/mysembly",
   "fundingUrl": "https://ko-fi.com/tigr19",
   "isDesktopOnly": true
 }
